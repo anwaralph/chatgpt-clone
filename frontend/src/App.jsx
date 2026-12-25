@@ -5,8 +5,7 @@ import ChatHeader from './components/ChatHeader/ChatHeader';
 import MessageList from './components/MessageList/MessageList';
 import ChatInput from './components/ChatInput/ChatInput';
 import './App.css';
-
-const API_BASE_URL = 'http://localhost:3777/api';
+const API_BASE_URL = 'https://chatgpt-clone-55lc.onrender.com/api';
 
 function App() {
   const [conversations, setConversations] = useState([]);
